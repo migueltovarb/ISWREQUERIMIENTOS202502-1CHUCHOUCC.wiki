@@ -24,7 +24,7 @@ La plataforma web busca ser una experiencia **Agil, segura y transparente**. don
 
 ## **Objetivo General**
 
-Centralizar y modernizar la gestión de tareas y proyectos de la empresa mejorando la organización de los proyuectos y la eficiencia de la productividad de los empleados. 
+Centralizar y modernizar la gestión de tareas y proyectos de la empresa mejorando la organización de los proyectos y la eficiencia de la productividad de los empleados. 
 
 
 ## **Funcionalidades principales**
